@@ -2,13 +2,14 @@ export type Locale = 'cs' | 'en' | 'de';
 
 export const translations = {
   cs: {
-    nav: ['Naše služby', 'O nás', 'Galerie'], navLabel: 'Hlavní navigace', homeLabel: 'Auto Bejda — úvod', specialist: 'PORSCHE SPECIALIST',
-    heroKicker: 'JAROŠOV NAD NEŽÁRKOU · EST. 1993', heroTitle: ['Vaše Porsche.', 'Naše ', 'vášeň.'], heroText: ['Servis, opravy a renovace vozů Porsche.', 'Od vzduchem chlazených klasik po současné modely.'], heroCta: 'Domluvit návštěvu', heroClaim: 'ŘEMESLO. ZKUŠENOSTI. CHARAKTER.', discover: 'Objevte Auto Bejda', side: 'KLASIKA I SOUČASNOST / PORSCHE',
-    servicesKicker: '01 / CO PRO VÁS DĚLÁME', servicesTitle: ['Výjimečné vozy.', 'Osobní přístup.'], servicesIntro: 'Každé Porsche má svůj příběh. Pomáháme mu pokračovat — pečlivou údržbou, poctivou opravou i návratem k původní kráse.',
-    services: [['Servis a opravy', 'Od pravidelné údržby po opravy. Péče o klasické i moderní vozy Porsche s respektem k jejich technice.'], ['Renovace klasik', 'Vracíme historickým vozům jejich charakter. Běžná údržba i celkové renovace klasických Porsche.'], ['Náhradní díly', 'Pomůžeme s výběrem náhradních dílů pro váš vůz. Dostupnost a konkrétní požadavky s vámi probereme osobně.'], ['Motorsport', 'Zkušenosti ze závodních tratí jsou součástí naší práce. Automobily nás baví v dílně i za jejími dveřmi.']],
-    storyPhoto: 'AUTO BEJDA / ZÁLEŽÍ NÁM NA DETAILU', storyKicker: '02 / NÁŠ PŘÍBĚH', storyTitle: ['Rodinná firma.', 'Společná vášeň.'], story: ['Naše cesta začala v roce 1993 opravami automobilů. Přes karosářské práce a historické vozy jsme se postupně dostali ke značce, která nás nepřestává bavit. Porsche.', 'Dnes se věnujeme klasickým i moderním vozům. Zkušenosti z renovací i motorsportu propojujeme s osobním přístupem rodinné firmy.'], meet: 'Poznejme se osobně', since: ['Začátek našeho', 'rodinného příběhu'], generationsKicker: 'JEDNA ZNAČKA. MNOHO PŘÍBĚHŮ.',
-    classic: ['01 / KLASICKÉ PORSCHE', 'Vzduchem chlazené.', 'Srdcem milované.', 'Údržba, opravy a renovace klasických vozů do roku 1997.'], modern: ['02 / MODERNÍ PORSCHE', 'Moderní technika.', 'Stejná vášeň.', 'Servis a opravy moderních vozů od roku 1997.'],
-    galleryKicker: '03 / Z NAŠÍ DÍLNY A TRATÍ', galleryTitle: 'Práce, která nás baví.', galleryHint: 'Nahlédněte blíž', contactKicker: '04 / OZVĚTE SE NÁM', contactTitle: ['Váš vůz si zaslouží', 'dobrou péči.'], contactText: ['Zavolejte nám nebo napište.', 'Společně probereme, co vaše Porsche potřebuje.'], classicContact: 'KLASICKÉ VOZY / DO ROKU 1997', modernContact: 'MODERNÍ VOZY / OD ROKU 1997', where: 'KDE NÁS NAJDETE', newSite: 'nový areál v centru obce', directions: 'Naplánovat cestu', footer: 'SPECIALISTÉ NA PORSCHE', top: 'Zpět nahoru',
+    nav: ['Naše služby', 'O nás', 'Galerie'], navLabel: 'Hlavní navigace', homeLabel: 'Auto Bejda — úvod', specialist: 'specialisté na Porsche',
+    heroKicker: 'JAROŠOV NAD NEŽÁRKOU', heroTitle: ['specialisté', 'na ', 'Porsche'],
+    heroText: ['Vítejte na stránkách společnosti AUTO BEJDA s.r.o., jejíž hlavní náplní je servis, opravy a renovace vozů Porsche. Dále se zabýváme náhradními díly na vozy Porsche a motorsportem.', 'Těšíme se na Vaši náštěvu'],
+    heroCta: 'Kontakty', heroClaim: 'AUTO BEJDA s.r.o.', discover: 'Naše služby', side: 'AUTO BEJDA / PORSCHE',
+    galleryKicker: 'AUTO BEJDA', galleryTitle: 'Galerie', galleryHint: 'Nahlédněte blíž',
+    contactKicker: 'AUTO BEJDA s.r.o.', contactTitle: ['Kontakty', ''], contactText: ['', ''],
+    classicContact: 'Klasické vozy Porsche (do roku 1997)', modernContact: 'Moderní vozy Porsche (od roku 1997)',
+    where: 'Provozovna', newSite: '(nový areál v centru obce)', directions: 'Naplánovat cestu', footer: 'specialisté na Porsche', top: 'Zpět nahoru',
   },
   en: {
     nav: ['Services', 'About us', 'Gallery'], navLabel: 'Main navigation', homeLabel: 'Auto Bejda — home', specialist: 'PORSCHE SPECIALISTS',
