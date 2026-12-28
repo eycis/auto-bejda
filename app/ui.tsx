@@ -5,6 +5,12 @@ const photos = [
   { src: '/images/gallery-1.jpg', alt: 'Závodní Porsche týmu GT2 Motorsport' },
   { src: '/images/gallery-2.jpg', alt: 'Renovovaná karoserie Porsche na výstavě' },
   { src: '/images/gallery-3.jpg', alt: 'Porsche s označením Auto Bejda na startu závodu' },
+  { src: '/images/karoserie.webp', alt: 'Dvě karoserie klasických Porsche během renovace' },
+  { src: '/images/lakovna.webp', alt: 'Čerstvě nalakovaná žlutá karoserie Porsche 911' },
+  { src: '/images/motor.webp', alt: 'Detail motoru při montáži v dílně' },
+  { src: '/images/servis.webp', alt: 'Stříbrné Porsche na zvedáku s demontovaným motorem' },
+  { src: '/images/boxy.webp', alt: 'Mechanici mění kola závodního Porsche v boxech' },
+  { src: '/images/zavody.webp', alt: 'Bílé Porsche se startovním číslem 24 na závodech do vrchu' },
 ];
 const labels = {
   cs: { enlarge: 'Zvětšit fotografii', enlarged: 'Zvětšená fotografie', close: 'Zavřít' },

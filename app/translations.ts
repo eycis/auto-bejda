@@ -6,7 +6,7 @@ export const translations = {
     heroKicker: 'RODINNÁ DÍLNA OD ROKU 1993', heroTitle: ['Specialisté', 'na ', 'Porsche'],
     heroText: ['Servisujeme moderní vozy a renovujeme klasická Porsche.', 'Najdete nás v centru Jarošova nad Nežárkou.'],
     heroCta: 'Kontakty', heroClaim: 'AUTO BEJDA s.r.o.', discover: 'Naše služby', side: 'AUTO BEJDA / PORSCHE',
-    galleryKicker: 'AUTO BEJDA', galleryTitle: 'Galerie', galleryHint: 'Nahlédněte blíž',
+    galleryTitle: 'Galerie',
     contactKicker: 'SERVIS A NÁHRADNÍ DÍLY', contactTitle: ['Kontakty', ''], contactText: ['', ''],
     classicContact: 'Klasické vozy Porsche (do roku 1997)', modernContact: 'Moderní vozy Porsche (od roku 1997)',
     where: 'Provozovna', newSite: 'Česká republika', directions: 'Naplánovat cestu', footer: 'specialisté na Porsche', top: 'Zpět nahoru',
