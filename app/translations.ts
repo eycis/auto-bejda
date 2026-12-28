@@ -3,13 +3,13 @@ export type Locale = 'cs' | 'en' | 'de';
 export const translations = {
   cs: {
     nav: ['Naše služby', 'O nás', 'Galerie'], navLabel: 'Hlavní navigace', homeLabel: 'Auto Bejda — úvod', specialist: 'specialisté na Porsche',
-    heroKicker: 'JAROŠOV NAD NEŽÁRKOU', heroTitle: ['specialisté', 'na ', 'Porsche'],
-    heroText: ['Vítejte na stránkách společnosti AUTO BEJDA s.r.o., jejíž hlavní náplní je servis, opravy a renovace vozů Porsche. Dále se zabýváme náhradními díly na vozy Porsche a motorsportem.', 'Těšíme se na Vaši náštěvu'],
+    heroKicker: 'RODINNÁ DÍLNA OD ROKU 1993', heroTitle: ['Specialisté', 'na ', 'Porsche'],
+    heroText: ['Servisujeme moderní vozy a renovujeme klasická Porsche.', 'Najdete nás v centru Jarošova nad Nežárkou.'],
     heroCta: 'Kontakty', heroClaim: 'AUTO BEJDA s.r.o.', discover: 'Naše služby', side: 'AUTO BEJDA / PORSCHE',
     galleryKicker: 'AUTO BEJDA', galleryTitle: 'Galerie', galleryHint: 'Nahlédněte blíž',
-    contactKicker: 'AUTO BEJDA s.r.o.', contactTitle: ['Kontakty', ''], contactText: ['', ''],
+    contactKicker: 'SERVIS A NÁHRADNÍ DÍLY', contactTitle: ['Kontakty', ''], contactText: ['', ''],
     classicContact: 'Klasické vozy Porsche (do roku 1997)', modernContact: 'Moderní vozy Porsche (od roku 1997)',
-    where: 'Provozovna', newSite: '(nový areál v centru obce)', directions: 'Naplánovat cestu', footer: 'specialisté na Porsche', top: 'Zpět nahoru',
+    where: 'Provozovna', newSite: 'Česká republika', directions: 'Naplánovat cestu', footer: 'specialisté na Porsche', top: 'Zpět nahoru',
   },
   en: {
     nav: ['Services', 'About us', 'Gallery'], navLabel: 'Main navigation', homeLabel: 'Auto Bejda — home', specialist: 'PORSCHE SPECIALISTS',
